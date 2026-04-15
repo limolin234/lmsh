@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.10)
 set(PROJECT_NAME lmsh)
 project(${PROJECT_NAME} LANGUAGES CXX)
 
-set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
@@ -36,6 +36,7 @@ target_link_libraries(${PROJECT_NAME}
     PRIVATE
         Boost::system
         Threads::Threads
+        readline
 )
 
 target_compile_options(${PROJECT_NAME} PRIVATE
