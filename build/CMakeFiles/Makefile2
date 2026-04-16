@@ -54,10 +54,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/limolin/my_projects/lml_shell
+CMAKE_SOURCE_DIR = /home/limolin/my_projects/lml_shell/no_vibe_coding
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/limolin/my_projects/lml_shell/build
+CMAKE_BINARY_DIR = /home/limolin/my_projects/lml_shell/no_vibe_coding/build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -81,14 +81,14 @@ clean: CMakeFiles/lmsh.dir/clean
 CMakeFiles/lmsh.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/limolin/my_projects/lml_shell/build/CMakeFiles --progress-num=1,2,3,4 "Built target lmsh"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles --progress-num=1,2 "Built target lmsh"
 .PHONY : CMakeFiles/lmsh.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/lmsh.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/lmsh.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles 0
 .PHONY : CMakeFiles/lmsh.dir/rule
 
 # Convenience name for target.
@@ -107,7 +107,7 @@ CMakeFiles/lmsh.dir/clean:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P /home/limolin/my_projects/lml_shell/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

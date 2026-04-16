@@ -8,9 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/limolin/my_projects/lml_shell/src/buildins.cpp" "CMakeFiles/lmsh.dir/src/buildins.cpp.o" "gcc" "CMakeFiles/lmsh.dir/src/buildins.cpp.o.d"
-  "/home/limolin/my_projects/lml_shell/src/main.cpp" "CMakeFiles/lmsh.dir/src/main.cpp.o" "gcc" "CMakeFiles/lmsh.dir/src/main.cpp.o.d"
-  "/home/limolin/my_projects/lml_shell/src/shell.cpp" "CMakeFiles/lmsh.dir/src/shell.cpp.o" "gcc" "CMakeFiles/lmsh.dir/src/shell.cpp.o.d"
+  "/home/limolin/my_projects/lml_shell/no_vibe_coding/src/main.cpp" "CMakeFiles/lmsh.dir/src/main.cpp.o" "gcc" "CMakeFiles/lmsh.dir/src/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -1,10 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/lmsh.dir/src/buildins.cpp.o"
-  "CMakeFiles/lmsh.dir/src/buildins.cpp.o.d"
   "CMakeFiles/lmsh.dir/src/main.cpp.o"
   "CMakeFiles/lmsh.dir/src/main.cpp.o.d"
-  "CMakeFiles/lmsh.dir/src/shell.cpp.o"
-  "CMakeFiles/lmsh.dir/src/shell.cpp.o.d"
   "lmsh"
   "lmsh.pdb"
 )

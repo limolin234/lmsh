@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/limolin/my_projects/lml_shell
+CMAKE_SOURCE_DIR = /home/limolin/my_projects/lml_shell/no_vibe_coding
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/limolin/my_projects/lml_shell/build
+CMAKE_BINARY_DIR = /home/limolin/my_projects/lml_shell/no_vibe_coding/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/build/CMakeFiles /home/limolin/my_projects/lml_shell/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles /home/limolin/my_projects/lml_shell/no_vibe_coding/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -113,7 +113,7 @@ preinstall/fast:
 
 # clear depends
 depend:
-	$(CMAKE_COMMAND) -P /home/limolin/my_projects/lml_shell/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
@@ -129,30 +129,6 @@ lmsh: cmake_check_build_system
 lmsh/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/build
 .PHONY : lmsh/fast
-
-src/buildins.o: src/buildins.cpp.o
-.PHONY : src/buildins.o
-
-# target to build an object file
-src/buildins.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/src/buildins.cpp.o
-.PHONY : src/buildins.cpp.o
-
-src/buildins.i: src/buildins.cpp.i
-.PHONY : src/buildins.i
-
-# target to preprocess a source file
-src/buildins.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/src/buildins.cpp.i
-.PHONY : src/buildins.cpp.i
-
-src/buildins.s: src/buildins.cpp.s
-.PHONY : src/buildins.s
-
-# target to generate assembly for a file
-src/buildins.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/src/buildins.cpp.s
-.PHONY : src/buildins.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -178,30 +154,6 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
-src/shell.o: src/shell.cpp.o
-.PHONY : src/shell.o
-
-# target to build an object file
-src/shell.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/src/shell.cpp.o
-.PHONY : src/shell.cpp.o
-
-src/shell.i: src/shell.cpp.i
-.PHONY : src/shell.i
-
-# target to preprocess a source file
-src/shell.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/src/shell.cpp.i
-.PHONY : src/shell.cpp.i
-
-src/shell.s: src/shell.cpp.s
-.PHONY : src/shell.s
-
-# target to generate assembly for a file
-src/shell.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/lmsh.dir/build.make CMakeFiles/lmsh.dir/src/shell.cpp.s
-.PHONY : src/shell.cpp.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -211,15 +163,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... lmsh"
-	@echo "... src/buildins.o"
-	@echo "... src/buildins.i"
-	@echo "... src/buildins.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
-	@echo "... src/shell.o"
-	@echo "... src/shell.i"
-	@echo "... src/shell.s"
 .PHONY : help
 
 
@@ -231,7 +177,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P /home/limolin/my_projects/lml_shell/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

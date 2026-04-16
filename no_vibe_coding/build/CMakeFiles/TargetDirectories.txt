@@ -1,3 +1,0 @@
-/home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles/lmsh.dir
-/home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles/edit_cache.dir
-/home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles/rebuild_cache.dir

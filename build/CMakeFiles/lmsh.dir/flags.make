@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB
 
-CXX_INCLUDES = -I/home/limolin/my_projects/lml_shell/inc
+CXX_INCLUDES = -I/home/limolin/my_projects/lml_shell/no_vibe_coding/inc
 
 CXX_FLAGS = -std=c++17 -Wall -Wextra -Wpedantic
 

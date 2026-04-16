@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/limolin/my_projects/lml_shell
+CMAKE_SOURCE_DIR = /home/limolin/my_projects/lml_shell/no_vibe_coding
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/limolin/my_projects/lml_shell/build
+CMAKE_BINARY_DIR = /home/limolin/my_projects/lml_shell/no_vibe_coding/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/lmsh.dir/depend.make
@@ -69,64 +69,32 @@ include CMakeFiles/lmsh.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/lmsh.dir/flags.make
 
-CMakeFiles/lmsh.dir/src/buildins.cpp.o: CMakeFiles/lmsh.dir/flags.make
-CMakeFiles/lmsh.dir/src/buildins.cpp.o: /home/limolin/my_projects/lml_shell/src/buildins.cpp
-CMakeFiles/lmsh.dir/src/buildins.cpp.o: CMakeFiles/lmsh.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/limolin/my_projects/lml_shell/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lmsh.dir/src/buildins.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lmsh.dir/src/buildins.cpp.o -MF CMakeFiles/lmsh.dir/src/buildins.cpp.o.d -o CMakeFiles/lmsh.dir/src/buildins.cpp.o -c /home/limolin/my_projects/lml_shell/src/buildins.cpp
-
-CMakeFiles/lmsh.dir/src/buildins.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lmsh.dir/src/buildins.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/limolin/my_projects/lml_shell/src/buildins.cpp > CMakeFiles/lmsh.dir/src/buildins.cpp.i
-
-CMakeFiles/lmsh.dir/src/buildins.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lmsh.dir/src/buildins.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/limolin/my_projects/lml_shell/src/buildins.cpp -o CMakeFiles/lmsh.dir/src/buildins.cpp.s
-
 CMakeFiles/lmsh.dir/src/main.cpp.o: CMakeFiles/lmsh.dir/flags.make
-CMakeFiles/lmsh.dir/src/main.cpp.o: /home/limolin/my_projects/lml_shell/src/main.cpp
+CMakeFiles/lmsh.dir/src/main.cpp.o: /home/limolin/my_projects/lml_shell/no_vibe_coding/src/main.cpp
 CMakeFiles/lmsh.dir/src/main.cpp.o: CMakeFiles/lmsh.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/limolin/my_projects/lml_shell/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/lmsh.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lmsh.dir/src/main.cpp.o -MF CMakeFiles/lmsh.dir/src/main.cpp.o.d -o CMakeFiles/lmsh.dir/src/main.cpp.o -c /home/limolin/my_projects/lml_shell/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lmsh.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lmsh.dir/src/main.cpp.o -MF CMakeFiles/lmsh.dir/src/main.cpp.o.d -o CMakeFiles/lmsh.dir/src/main.cpp.o -c /home/limolin/my_projects/lml_shell/no_vibe_coding/src/main.cpp
 
 CMakeFiles/lmsh.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lmsh.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/limolin/my_projects/lml_shell/src/main.cpp > CMakeFiles/lmsh.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/limolin/my_projects/lml_shell/no_vibe_coding/src/main.cpp > CMakeFiles/lmsh.dir/src/main.cpp.i
 
 CMakeFiles/lmsh.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lmsh.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/limolin/my_projects/lml_shell/src/main.cpp -o CMakeFiles/lmsh.dir/src/main.cpp.s
-
-CMakeFiles/lmsh.dir/src/shell.cpp.o: CMakeFiles/lmsh.dir/flags.make
-CMakeFiles/lmsh.dir/src/shell.cpp.o: /home/limolin/my_projects/lml_shell/src/shell.cpp
-CMakeFiles/lmsh.dir/src/shell.cpp.o: CMakeFiles/lmsh.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/limolin/my_projects/lml_shell/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/lmsh.dir/src/shell.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lmsh.dir/src/shell.cpp.o -MF CMakeFiles/lmsh.dir/src/shell.cpp.o.d -o CMakeFiles/lmsh.dir/src/shell.cpp.o -c /home/limolin/my_projects/lml_shell/src/shell.cpp
-
-CMakeFiles/lmsh.dir/src/shell.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lmsh.dir/src/shell.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/limolin/my_projects/lml_shell/src/shell.cpp > CMakeFiles/lmsh.dir/src/shell.cpp.i
-
-CMakeFiles/lmsh.dir/src/shell.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lmsh.dir/src/shell.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/limolin/my_projects/lml_shell/src/shell.cpp -o CMakeFiles/lmsh.dir/src/shell.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/limolin/my_projects/lml_shell/no_vibe_coding/src/main.cpp -o CMakeFiles/lmsh.dir/src/main.cpp.s
 
 # Object files for target lmsh
 lmsh_OBJECTS = \
-"CMakeFiles/lmsh.dir/src/buildins.cpp.o" \
-"CMakeFiles/lmsh.dir/src/main.cpp.o" \
-"CMakeFiles/lmsh.dir/src/shell.cpp.o"
+"CMakeFiles/lmsh.dir/src/main.cpp.o"
 
 # External object files for target lmsh
 lmsh_EXTERNAL_OBJECTS =
 
-lmsh: CMakeFiles/lmsh.dir/src/buildins.cpp.o
 lmsh: CMakeFiles/lmsh.dir/src/main.cpp.o
-lmsh: CMakeFiles/lmsh.dir/src/shell.cpp.o
 lmsh: CMakeFiles/lmsh.dir/build.make
 lmsh: /usr/lib/x86_64-linux-gnu/libboost_system.so.1.83.0
 lmsh: CMakeFiles/lmsh.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/limolin/my_projects/lml_shell/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable lmsh"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable lmsh"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/lmsh.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -138,6 +106,6 @@ CMakeFiles/lmsh.dir/clean:
 .PHONY : CMakeFiles/lmsh.dir/clean
 
 CMakeFiles/lmsh.dir/depend:
-	cd /home/limolin/my_projects/lml_shell/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/limolin/my_projects/lml_shell /home/limolin/my_projects/lml_shell /home/limolin/my_projects/lml_shell/build /home/limolin/my_projects/lml_shell/build /home/limolin/my_projects/lml_shell/build/CMakeFiles/lmsh.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/limolin/my_projects/lml_shell/no_vibe_coding/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/limolin/my_projects/lml_shell/no_vibe_coding /home/limolin/my_projects/lml_shell/no_vibe_coding /home/limolin/my_projects/lml_shell/no_vibe_coding/build /home/limolin/my_projects/lml_shell/no_vibe_coding/build /home/limolin/my_projects/lml_shell/no_vibe_coding/build/CMakeFiles/lmsh.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/lmsh.dir/depend
 

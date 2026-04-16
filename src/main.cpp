@@ -1,48 +1,39 @@
-#include "shell.hpp"
-
+#include "main.hpp"
 #include <iostream>
+#include <vector>
+#include <string>
+#include <csignal>
+#include <cstdlib>
 #include <unistd.h>
+#include <regex>
+#include <readline/readline.h>
 #include <readline/history.h>
 
-int main()
+volatile sig_atomic_t g_sigint = 0;
+
+void sigint_handler(int signo)
 {
-    ShellState state;
-    state.interactive = isatty(STDIN_FILENO) && isatty(STDOUT_FILENO);
+    (void)signo;
+    g_sigint = 1;
+    write(STDOUT_FILENO, "\n", 1);
+    rl_replace_line("", 0);   // 清空当前输入
+    rl_on_new_line();         // 告诉 readline 换到新行
+    rl_redisplay();           // 重新显示 prompt
+}
 
-    if (state.interactive)
-        install_interactive_signals(state);
-    else
-        install_default_signals();
+int main(){
+    using std::string;using std::cout;using std::endl;using std::vector;
+    bool is_interactive = isatty(STDIN_FILENO);
+    if(is_interactive) signal(SIGINT, sigint_handler);
+    while(1){
+        char* c_line = readline(is_interactive?lml::build_prompt().c_str():"");
+        if(c_line == 0) break;
+        std::string line(c_line);free(c_line);c_line = nullptr;
+        if(line.empty()) continue;
+        if(is_interactive) add_history(line.c_str());
+        //基本处理和解析 处理EOF退出 获取(c_str)line
 
-    while (true) {
-        auto line = read_line(state, state.interactive ? make_prompt() : "");
-
-        if (!line) {
-            if (state.interactive)
-                std::cout << "exit\n";
-            break;
-        }
-
-        if (state.sigint_received) {
-            state.sigint_received = 0;
-            continue;
-        }
-
-        if (line->empty())
-            continue;
-
-        if (state.interactive)
-            add_history(line->c_str());
-
-        auto args = split_simple(*line);
-        if (args.empty())
-            continue;
-
-        if (is_builtin(args))
-            state.last_status = run_builtin(state, args);
-        else
-            state.last_status = run_external(state, args);
+        if(lml::check_exit(line)) break;
+        lml::exec_with_vec(lml::divide_by_blank(line));
     }
-
-    return state.last_status;
 }
